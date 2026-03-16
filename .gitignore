@@ -1,0 +1,12 @@
+# API keys — never commit
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
